@@ -1,0 +1,17 @@
+pip>=25.0,<26.0
+setuptools>=75.0,<81.0
+wheel>=0.45,<1.0
+
+# Keep runtime on Python 3.12 for best package compatibility.
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+scikit-learn>=1.5,<2.0
+sentence-transformers>=3.0,<4.0
+streamlit>=1.41,<2.0
+python-dotenv>=1.0,<2.0
+
+Create requirements.txt
+sentence-transformers
+flask
+numpy
+endee
